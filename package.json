@@ -1,5 +1,5 @@
 {
-  "name": "contextmanager-project",
+  "name": "@iflow-mcp/contextmanager-project",
   "version": "1.0.0",
   "description": "MCP Server implementations for handling context for project management",
   "type": "module",
@@ -13,7 +13,7 @@
     "*.txt"
   ],
   "scripts": {
-    "build": "tsc && shx chmod +x index.js && cp project_*.txt ../main/descriptions",
+    "build": "tsc && shx chmod +x index.js",
     "prepare": "npm run build",
     "start": "node index.js"
   },

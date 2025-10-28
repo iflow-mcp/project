@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "name": "status:active",
+      "entityType": "status",
+      "observations": [
+        "A active status value"
+      ]
+    },
+    {
+      "name": "status:completed",
+      "entityType": "status",
+      "observations": [
+        "A completed status value"
+      ]
+    },
+    {
+      "name": "status:pending",
+      "entityType": "status",
+      "observations": [
+        "A pending status value"
+      ]
+    },
+    {
+      "name": "status:blocked",
+      "entityType": "status",
+      "observations": [
+        "A blocked status value"
+      ]
+    },
+    {
+      "name": "status:cancelled",
+      "entityType": "status",
+      "observations": [
+        "A cancelled status value"
+      ]
+    },
+    {
+      "name": "priority:high",
+      "entityType": "priority",
+      "observations": [
+        "A high priority value"
+      ]
+    },
+    {
+      "name": "priority:low",
+      "entityType": "priority",
+      "observations": [
+        "A low priority value"
+      ]
+    }
+  ],
+  "relations": []
+}
